@@ -1,3 +1,8 @@
+## Unreleased
+- **FIX:** Dispose the `PageController` created by `AutoTabView`, and dispose the route information
+  provider, delegate, navigation history, active guard observer and reevaluate listenable created by
+  `RootStackRouter.config()`, so disposing a router releases them.
+
 ## 11.2.0
 - **CHORE:** Migrate to material_ui and cupertino_ui packages
 ## 11.1.0
